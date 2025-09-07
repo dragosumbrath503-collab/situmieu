@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>RC Community</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root{
+      --bg:#12001a;
+      --panel:#1a0026;
+      --glass:rgba(20,0,40,0.7);
+      --accent:#b080ff;
+      --text:#e0c3ff;
+      --sub:#c8a8ff;
+      --muted:#ddd;
+    }
+    *{box-sizing:border-box}
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: #fff;
+    }
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    header img.logo { height: 40px; }
+    nav a {
+      margin: 0 15px;
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 120px 40px 60px 40px;
+      background: linear-gradient(135deg, #200030, var(--bg));
+      min-height: 70vh;
+      gap: 30px;
+    }
+    .hero-text { max-width: 720px; }
+    .hero-text h1 {
+      font-size: 42px;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+    .hero-text p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--sub);
+    }
+    .hero img.hero-logo { max-width: 280px; filter: drop-shadow(0 10px 24px rgba(176,128,255,.25)); }
+
+    /* TEAM STYLE */
+    .section { padding: 60px 40px; }
+    .section h2{
+      margin: 0 0 10px 0;
+      font-size: 32px;
+      color: var(--text);
+      text-align:center;
+    }
+    .section p{
+      text-align:center;
+      color: var(--sub);
+      margin-bottom:30px;
+    }
+    .team-box{
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom:30px;
+      max-width:700px;
+      margin-left:auto;
+      margin-right:auto;
+    }
+    .team-box h3{
+      font-size:20px;
+      margin:0 0 15px 0;
+      color:var(--text);
+    }
+    .team-box h3 span{
+      font-size:14px;
+      color:var(--sub);
+      font-weight:400;
+    }
+    .member{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      background:rgba(255,255,255,0.02);
+      border:1px solid rgba(255,255,255,0.05);
+      padding:10px 14px;
+      border-radius:10px;
+      margin-bottom:10px;
+    }
+    .member-left{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+    .member img{
+      width:40px;
+      height:40px;
+      border-radius:50%;
+    }
+    .member .name{ font-weight:600; color:var(--text); }
+    .member .role{ font-size:13px; color:var(--sub); }
+    .member .quote{ font-size:12px; color:var(--sub); font-style:italic; margin-left:20px; white-space:nowrap; }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--panel);
+      color: #aaa;
+      font-size: 14px;
+      border-top:1px solid rgba(255,255,255,0.06);
+      margin-top:30px;
+    }
+    .discord-btn{
+      padding:8px 16px;
+      background:var(--accent);
+      color:#fff;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+      transition:background .2s;
+    }
+    .discord-btn:hover{ background:#9a60ff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display:flex; align-items:center; gap:15px;">
+      <img src="image-removebg-preview (1).png" alt="RC Logo" class="logo">
+      <a href="https://discord.gg/b2XvFCMT6X" target="_blank" class="discord-btn">Discord</a>
+    </div>
+    <nav>
+      <a href="#">Acasă</a>
+      <a href="#staff">Echipă</a>
+      <a href="#announcements">Anunțuri</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1> România Community - <br> Împreună scriem povestea!</h1>
+      <p>Cea mai unită și activă comunitate, pasionată de gaming și distracție non-stop. 
+         Alătură-te și descoperă serverele noastre, echipa noastră dedicată și anunțurile 
+         despre cele mai noi evenimente.</p>
+    </div>
+    <img src="image-removebg-preview (1).png" alt="RC Logo" class="hero-logo">
+  </section>
+
+  <!-- STAFF SECTION REBUILT -->
+  <section id="staff" class="section">
+    <h2>Echipa Noastră</h2>
+    <p>Cunoaște oamenii dedicați care fac posibilă experiența ta de gaming</p>
+
+    <!-- Fondatori -->
+    <div class="team-box">
+      <h3>Fondatori Comunitate <span>(2 membri activi)</span></h3>
+      <div class="member">
+        <div class="member-left">
+          <img src="tiganuexe.png" alt="tiganuexe">
+          <div>
+            <div class="name">tiganuexe</div>
+            <div class="role">Fondator Comunitate</div>
+          </div>
+        </div>
+        <div class="quote">Money don’t make me, I make money.</div>
+      </div>
+      <div class="member">
+        <div class="member-left">
+          <img src="radu.png" alt="radu">
+          <div>
+            <div class="name">_raduuu_</div>
+            <div class="role">Fondator Comunitate</div>
+          </div>
+        </div>
+        <div class="quote">Fuck Drake.</div>
+      </div>
+    </div>
+
+    <!-- Staff -->
+    <div class="team-box">
+      <h3>Staff <span>(4 membri activi)</span></h3>
+      <div class="member">
+        <div class="member-left">
+          <img src="ana.png" alt="_soulz_1">
+          <div>
+            <div class="name">_soulz_1</div>
+            <div class="role">Moderator</div>
+          </div>
+        </div>
+        <div class="quote">aici vine mesajul tău</div>
+      </div>
+      <div class="member">
+        <div class="member-left">
+          <img src="raduq.15.png" alt="raduq.15">
+          <div>
+            <div class="name">raduq.15</div>
+            <div class="role">Moderator</div>
+          </div>
+        </div>
+        <div class="quote">aici vine mesajul tău</div>
+      </div>
+      <div class="member">
+        <div class="member-left">
+          <img src="franci30_.png" alt="franci30_">
+          <div>
+            <div class="name">franci30_</div>
+            <div class="role">Moderator</div>
+          </div>
+        </div>
+        <div class="quote">Dacă viața îți dă lămâi, fă-ți o limonadă.</div>
+      </div>
+      <div class="member">
+        <div class="member-left">
+          <img src="stardroper.png" alt="stardroper">
+          <div>
+            <div class="name">stardroper</div>
+            <div class="role">Helper în Teste</div>
+          </div>
+        </div>
+        <div class="quote">Dacă are o gaură are un scop.</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ANUNȚURI -->
+  <section id="announcements" class="section">
+    <h2>Anunțuri</h2>
+    <p>Aici vei găsi cele mai noi noutăți din comunitatea noastră</p>
+
+    <div class="team-box">
+      <h3>Mesaj important</h3>
+      <div class="member">
+        <div class="member-left">
+          <img src="tiganuexe.png" alt="Anunț">
+          <div>
+            <div class="name">tiganuexe</div>
+            <div class="role">Fondator Comunitate</div>
+          </div>
+        </div>
+        <div class="quote">La suma de 75 de membri pe server se va organiza un giveaway de 5 euro PaySafe!.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 România Community. Toate drepturile rezervate.
+  </footer>
+</body>
+</html>
